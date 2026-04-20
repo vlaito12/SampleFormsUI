@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="SampleForms.BasicControls/SampleForms.BasicControls.vbproj" />
+  <Project Path="SampleForms.DataViews/SampleForms.DataViews.vbproj" />
+  <Project Path="SampleForms.DeepNesting/SampleForms.DeepNesting.vbproj" />
+  <Project Path="SampleForms.LayoutContainers/SampleForms.LayoutContainers.vbproj" />
+  <Project Path="SampleForms.MenusToolbars/SampleForms.MenusToolbars.vbproj" />
+  <Project Path="SampleForms.MultiFormPack/SampleForms.MultiFormPack.vbproj" />
+  <Project Path="SampleForms.TabAndSplit/SampleForms.TabAndSplit.vbproj" />
+</Solution>

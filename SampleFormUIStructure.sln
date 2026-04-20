@@ -1,0 +1,57 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11626.173 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.BasicControls", "SampleForms.BasicControls\SampleForms.BasicControls.vbproj", "{A3474A72-0B1E-46D6-BBCA-57C0F7193DB7}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.LayoutContainers", "SampleForms.LayoutContainers\SampleForms.LayoutContainers.vbproj", "{0BB30E18-03A8-4DA8-8E92-E8A912980EA7}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.TabAndSplit", "SampleForms.TabAndSplit\SampleForms.TabAndSplit.vbproj", "{FB1B743D-B73F-4862-9F8E-CB3C3E3155B5}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.MenusToolbars", "SampleForms.MenusToolbars\SampleForms.MenusToolbars.vbproj", "{B9DA306E-3E39-4059-85FF-F760A239390A}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.DataViews", "SampleForms.DataViews\SampleForms.DataViews.vbproj", "{D777DBF6-1DEB-470F-9944-B5D1C2D38B05}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.DeepNesting", "SampleForms.DeepNesting\SampleForms.DeepNesting.vbproj", "{0441FA09-E95D-459F-81D4-7884D86B6633}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SampleForms.MultiFormPack", "SampleForms.MultiFormPack\SampleForms.MultiFormPack.vbproj", "{F31DBD35-7C52-44D8-8E4C-CC4B07AB667F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3474A72-0B1E-46D6-BBCA-57C0F7193DB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3474A72-0B1E-46D6-BBCA-57C0F7193DB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3474A72-0B1E-46D6-BBCA-57C0F7193DB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3474A72-0B1E-46D6-BBCA-57C0F7193DB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0BB30E18-03A8-4DA8-8E92-E8A912980EA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BB30E18-03A8-4DA8-8E92-E8A912980EA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BB30E18-03A8-4DA8-8E92-E8A912980EA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BB30E18-03A8-4DA8-8E92-E8A912980EA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB1B743D-B73F-4862-9F8E-CB3C3E3155B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB1B743D-B73F-4862-9F8E-CB3C3E3155B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB1B743D-B73F-4862-9F8E-CB3C3E3155B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB1B743D-B73F-4862-9F8E-CB3C3E3155B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9DA306E-3E39-4059-85FF-F760A239390A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9DA306E-3E39-4059-85FF-F760A239390A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9DA306E-3E39-4059-85FF-F760A239390A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9DA306E-3E39-4059-85FF-F760A239390A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D777DBF6-1DEB-470F-9944-B5D1C2D38B05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D777DBF6-1DEB-470F-9944-B5D1C2D38B05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D777DBF6-1DEB-470F-9944-B5D1C2D38B05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D777DBF6-1DEB-470F-9944-B5D1C2D38B05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0441FA09-E95D-459F-81D4-7884D86B6633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0441FA09-E95D-459F-81D4-7884D86B6633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0441FA09-E95D-459F-81D4-7884D86B6633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0441FA09-E95D-459F-81D4-7884D86B6633}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F31DBD35-7C52-44D8-8E4C-CC4B07AB667F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F31DBD35-7C52-44D8-8E4C-CC4B07AB667F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F31DBD35-7C52-44D8-8E4C-CC4B07AB667F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F31DBD35-7C52-44D8-8E4C-CC4B07AB667F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
